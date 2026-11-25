@@ -1,0 +1,28 @@
+
+
+
+h1 {
+    color: white;
+    background-color: grey;
+}
+
+.title {
+    color: black;
+    
+}
+
+div {
+    width: 300px;
+    border: 1px solid black;
+    padding: 10px;
+    margin: 200px 0px ;
+    display: inline-block;
+    
+}
+.container1{
+    background-color: lightblue;
+
+}
+.container2 {
+    background-color: beige;
+}
