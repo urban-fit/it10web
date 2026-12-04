@@ -1,0 +1,17 @@
+.body{
+    background-image: url(https://i.pinimg.com/736x/d5/2c/8a/d52c8a60f80e0da19c3975829289d60b.jpg;);
+    background:cover;
+}
+.text{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.titles{
+    background-color:transparent ;
+    color: white;
+    text-align: center; 
+    text-decoration: none;
+    text-underline-offset: 5px;
+    text-transform: none;
+    text-shadow: 2px 2px 3px green;
+}
