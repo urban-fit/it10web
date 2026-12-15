@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
         else if (username.value === "localminds" && password.value === "54321") {
-            alert("Correct na boiiiii!!!");
+            alert("Putik kamay tama ohh!!!");
         }
 
         else {
