@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script src="jssample.js"></script>
+    <script>
+        console.log("This is Embedding");
+        montenegro();
+        underage(19);
+        tree(5);
+    </script>
+
+
+</head>
+
+<body>
+    <h1>Hello</h1>
+    <div id="mganames">
+        <h3 id="names">Gale</h3>
+        <h3 id="names">Diolata</h3>
+        <h3 id="names">Caybay</h3>
+    </div>
+
+    <input type="text" id="inputTitle">
+    <input type="color" id="colorvalue" onchange="changecolor()">
+    <button onclick="changetitle()">change title</button>
+    <button class="melendez" onclick="alert('hello melendez')">Press Me</button>
+    <button class="diolata" onclick="diolata()">Ipakita si diolata</button>
+    <button class="gale" onclick="crawler()">Kinsa siya</button>
+    <button onclick="Selector()">Selections</button>
+    <button onclick="addname()">Add a name</button>
+
+    <h1>Hello Diolata</h1>
+</body>
+
+<script>
+    function changecolor(){
+        var titleh1 = document.querySelector("h1");
+        var colorval = document.querySelector("#colorvalue");
+        titleh1.style.color = colorval.value;
+        document.body.style.backgroundColor = colorval.value;
+    }
+
+    function changetitle(){
+        var ntitle = document.querySelector("#inputTitle");
+        var titleh1 = document.querySelector("h1");
+        var inputvalue = ntitle.value;
+
+        if (inputvalue == "hello"){
+            alert("Correct Value");
+        }else{
+            alert("incorrect value")
+        }
+
+
+
+    }
+
+    function addname(){
+        var divnames = document.querySelector("h3#names");
+        divnames.style.textDecoration = "underline";
+        
+    }
+
+    function diolata() {
+        var title = document.querySelector("h1");
+        title.innerHTML = "Dili, si diolata jud ani";
+    }
+    function crawler() {
+        var child = document.body.children[1].children[0];
+
+        console.log(child);
+    }
+
+    function Selector(){
+        var selected = document.querySelectorAll("h3#names");
+        selected[1].style.color = "blue"
+    }
+</script>
+
+</html>
