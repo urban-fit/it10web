@@ -27,11 +27,6 @@ menuToggle.addEventListener("click", function () {
 
 });
 
-
-// =====================================
-// ACTIVE NAVIGATION
-// =====================================
-
 const navLinks = document.querySelectorAll(".nav-link");
 
 navLinks.forEach(function (link) {
@@ -51,11 +46,6 @@ navLinks.forEach(function (link) {
     });
 
 });
-
-
-// =====================================
-// ACTIVE NAVIGATION WHILE SCROLLING
-// =====================================
 
 const sections = document.querySelectorAll("main section[id]");
 
@@ -109,10 +99,6 @@ window.addEventListener("scroll", updateNavigation);
 updateNavigation();
 
 
-// =====================================
-// CLOSE SIDEBAR WHEN CLICKING OUTSIDE
-// =====================================
-
 document.addEventListener("click", function (event) {
 
     if (
@@ -136,11 +122,6 @@ document.addEventListener("keydown", function (event) {
     }
 
 });
-
-
-// =====================================
-// PORTFOLIO PROJECT FILTER
-// =====================================
 
 const filterButtons =
     document.querySelectorAll(".filter-btn");
@@ -185,11 +166,6 @@ filterButtons.forEach(function (button) {
 
 });
 
-
-// =====================================
-// ANIMATED SKILL PROGRESS BARS
-// =====================================
-
 const skillsSection =
     document.getElementById("skills");
 
@@ -227,10 +203,6 @@ const skillsObserver = new IntersectionObserver(
 skillsObserver.observe(skillsSection);
 
 
-// =====================================
-// BACK TO TOP BUTTON
-// =====================================
-
 const backToTop =
     document.getElementById("backToTop");
 
@@ -260,18 +232,8 @@ backToTop.addEventListener("click", function () {
 
 });
 
-
-// =====================================
-// AUTOMATIC COPYRIGHT YEAR
-// =====================================
-
 document.getElementById("year").textContent =
     new Date().getFullYear();
-
-
-// =====================================
-// MISSING IMAGE PLACEHOLDER
-// =====================================
 
 const projectImages =
     document.querySelectorAll(".project-image img");

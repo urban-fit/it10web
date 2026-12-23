@@ -20,8 +20,6 @@
     );
 }
 
-/* GENERAL */
-
 * {
 
     margin: 0;
@@ -77,8 +75,6 @@ img {
     background: var(--orange);
     border-radius: 10px;
 }
-
-/* SIDEBAR */
 
 .sidebar {
     position: fixed;
@@ -157,8 +153,6 @@ img {
     color: var(--orange);
 }
 
-/* HIRE ME CARD */
-
 .hire-card {
     background: linear-gradient(
         135deg,
@@ -217,15 +211,11 @@ img {
     transform: translateY(-3px);
 }
 
-/* MAIN CONTENT */
-
 .main-content {
     margin-left: 260px;
     padding: 15px 4%;
     max-width: 1800px;
 }
-
-/* BUTTONS */
 
 .gradient-btn {
     display: inline-flex;
@@ -263,8 +253,6 @@ img {
 .outline-btn:hover {
     color: var(--orange-light);
 }
-
-/* HERO SECTION */
 
 .hero {
     display: grid;
@@ -452,8 +440,6 @@ img {
     color: var(--muted);
 }
 
-/* SECTION GENERAL */
-
 .section {
     padding: 40px 0;
     border-top: 1px solid var(--border);
@@ -464,8 +450,6 @@ img {
     font-weight: 600;
     margin-bottom: 25px;
 }
-
-/* ABOUT ME */
 
 .about-grid {
     display: grid;
@@ -512,8 +496,6 @@ img {
     font-size: 15px;
     margin-top: 3px;
 }
-
-/* SERVICES */
 
 .services-grid {
     display: grid;
@@ -585,8 +567,6 @@ img {
     margin-left: 5px;
 }
 
-/* PROJECT FILTERS */
-
 .project-filters {
     display: flex;
     flex-wrap: wrap;
@@ -609,8 +589,6 @@ img {
     background: var(--gradient);
     color: white;
 }
-
-/* PROJECTS */
 
 .projects-grid {
     display: grid;
@@ -677,8 +655,6 @@ img {
 .project-card.hide {
     display: none;
 }
-
-/* STATS BANNER */
 
 .stats-banner {
     display: grid;
@@ -758,8 +734,6 @@ img {
     background: var(--gradient);
     transition: width 1.5s ease;
 }
-
-/* CONTACT SECTION */
 
 .contact-section {
     display: grid;
@@ -862,8 +836,6 @@ form button {
     overflow-wrap: anywhere;
 }
 
-/* FOOTER */
-
 footer {
     display: flex;
     justify-content: space-between;
@@ -873,8 +845,6 @@ footer {
     font-size: 10px;
     color: var(--muted);
 }
-
-/* MOBILE MENU */
 
 .menu-toggle {
     display: none;
@@ -890,8 +860,6 @@ footer {
     font-size: 20px;
     z-index: 1100;
 }
-
-/* BACK TO TOP */
 
 #backToTop {
     position: fixed;
@@ -913,8 +881,6 @@ footer {
     opacity: 1;
     visibility: visible;
 }
-
-/* RESPONSIVE DESIGN */
 
 @media (max-width: 1200px) {
 
@@ -1105,8 +1071,6 @@ footer {
         font-size: 23px;
     }
 }
-
-/* REDUCED MOTION ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
 
